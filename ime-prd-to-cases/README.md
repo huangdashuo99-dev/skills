@@ -236,3 +236,12 @@ python scripts/generate_bug_template.py
 
 MIT License
 
+## 📮 联系方式
+
+如有问题或建议，请联系 hds。
+
+---
+
+**版本**：v2.5  
+**最后更新**：2026-05-19  
+**维护者**：hds
