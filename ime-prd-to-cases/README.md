@@ -236,12 +236,3 @@ python scripts/generate_bug_template.py
 
 MIT License
 
-## 📮 联系方式
-
-如有问题或建议，请联系测试团队。
-
----
-
-**版本**：v2.0  
-**最后更新**：2024-05-11  
-**维护者**：测试团队
